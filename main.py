@@ -9,13 +9,19 @@ def main():
     print("Screen width: 1280")
     print("Screen height: 720")
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
-    while True:
+
+    clock = pygame.time.Clock()
+    dt = 0
+    while True: ##Gameloop starts here
         log_state()
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 return
+            
         screen.fill("black")
         pygame.display.flip()
+        dt = clock.tick(60) / 1000
+        print(dt)
 
 
 if __name__ == "__main__":
