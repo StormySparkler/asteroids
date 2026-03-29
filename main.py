@@ -1,12 +1,10 @@
 import pygame
 import sys
-from constants import SCREEN_HEIGHT
-from constants import SCREEN_WIDTH
-from logger import log_state
+from constants import SCREEN_HEIGHT, SCREEN_WIDTH
+from logger import log_state, log_event
 from player import Player
 from asteroid import Asteroid
 from asteroidfield import AsteroidField
-from logger import log_event
 from shot import Shot
 
 def main():
