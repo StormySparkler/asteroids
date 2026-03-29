@@ -1,5 +1,4 @@
-import pygame
-import random
+import pygame, random
 from asteroid import Asteroid
 from constants import *
 
