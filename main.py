@@ -1,5 +1,4 @@
-import pygame
-import sys
+import pygame, sys
 from constants import SCREEN_HEIGHT, SCREEN_WIDTH
 from logger import log_state, log_event
 from player import Player
@@ -41,7 +40,7 @@ def main():
                 if asteroid.collides_with(shot):
                     log_event("asteroid_shot")
                     shot.kill()
-                    asteroid.kill()
+                    asteroid.split()
             
         screen.fill("black")
         updatable.update(dt)
